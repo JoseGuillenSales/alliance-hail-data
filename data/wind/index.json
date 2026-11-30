@@ -739,5 +739,6 @@
 {"date":"2026-11-25","status":"none","maxMph":50},
 {"date":"2026-11-26","status":"none","maxMph":56},
 {"date":"2026-11-27","status":"wind","maxMph":87,"file":"days/2026-11-27.json","bbox":[-106.6537,39.0036,-105.2851,40.943]},
-{"date":"2026-11-28","status":"wind","maxMph":80,"reports":172,"maxReportMph":78,"file":"days/2026-11-28.json","bbox":[-108.9281,36.99,-102.04,41.0],"cities":{"fort-collins":63,"pueblo":67,"centennial":60}}
+{"date":"2026-11-28","status":"wind","maxMph":80,"reports":174,"maxReportMph":78,"file":"days/2026-11-28.json","bbox":[-108.9281,36.99,-102.04,41.0],"cities":{"fort-collins":63,"pueblo":67,"centennial":60}},
+{"date":"2026-11-29","status":"none","maxMph":60,"reports":1,"maxReportMph":51}
 ]}
