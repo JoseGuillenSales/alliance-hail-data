@@ -743,5 +743,6 @@
 {"date":"2026-11-29","status":"none","maxMph":60,"reports":1,"maxReportMph":51},
 {"date":"2026-11-30","status":"wind","maxMph":72,"file":"days/2026-11-30.json","bbox":[-106.095,36.99,-104.8827,40.5328]},
 {"date":"2026-12-01","status":"none","maxMph":61,"reports":2,"maxReportMph":51},
-{"date":"2026-12-02","status":"wind","maxMph":63,"file":"days/2026-12-02.json","bbox":[-108.835,37.7364,-108.755,37.86]}
+{"date":"2026-12-02","status":"wind","maxMph":63,"file":"days/2026-12-02.json","bbox":[-108.835,37.7364,-108.755,37.86]},
+{"date":"2026-12-03","status":"none","maxMph":58}
 ]}
