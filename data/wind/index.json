@@ -745,5 +745,7 @@
 {"date":"2026-12-01","status":"none","maxMph":61,"reports":2,"maxReportMph":51},
 {"date":"2026-12-02","status":"wind","maxMph":63,"file":"days/2026-12-02.json","bbox":[-108.835,37.7364,-108.755,37.86]},
 {"date":"2026-12-03","status":"none","maxMph":58},
-{"date":"2026-12-04","status":"none","maxMph":57}
+{"date":"2026-12-04","status":"none","maxMph":57},
+{"date":"2026-12-05","status":"none","maxMph":52},
+{"date":"2026-12-06","status":"none","maxMph":59}
 ]}
