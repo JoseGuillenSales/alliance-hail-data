@@ -751,5 +751,6 @@
 {"date":"2026-12-07","status":"none","maxMph":39},
 {"date":"2026-12-08","status":"none","maxMph":60},
 {"date":"2026-12-09","status":"wind","maxMph":79,"reports":98,"maxReportMph":82,"file":"days/2026-12-09.json","bbox":[-108.91,36.99,-102.04,41.0],"cities":{"fort-collins":65}},
-{"date":"2026-12-10","status":"missing","reason":"Wind files found for 18 of 24 hours"}
+{"date":"2026-12-10","status":"wind","maxMph":75,"file":"days/2026-12-10.json","bbox":[-106.1495,39.0952,-105.4072,40.8198]},
+{"date":"2026-12-11","status":"missing","reason":"Wind files found for 18 of 24 hours"}
 ]}
