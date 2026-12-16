@@ -756,5 +756,5 @@
 {"date":"2026-12-12","status":"wind","maxMph":87,"file":"days/2026-12-12.json","bbox":[-106.4448,36.99,-104.8472,40.98]},
 {"date":"2026-12-13","status":"wind","maxMph":72,"file":"days/2026-12-13.json","bbox":[-106.17,38.8772,-105.49,40.3038]},
 {"date":"2026-12-14","status":"wind","maxMph":70,"file":"days/2026-12-14.json","bbox":[-106.1686,38.8802,-105.51,40.1081]},
-{"date":"2026-12-15","status":"missing","reason":"Wind files found for 18 of 24 hours"}
+{"date":"2026-12-15","status":"wind","maxMph":73,"file":"days/2026-12-15.json","bbox":[-108.9379,38.1622,-105.1764,41.0]}
 ]}
