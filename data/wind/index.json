@@ -757,5 +757,6 @@
 {"date":"2026-12-13","status":"wind","maxMph":72,"file":"days/2026-12-13.json","bbox":[-106.17,38.8772,-105.49,40.3038]},
 {"date":"2026-12-14","status":"wind","maxMph":70,"file":"days/2026-12-14.json","bbox":[-106.1686,38.8802,-105.51,40.1081]},
 {"date":"2026-12-15","status":"wind","maxMph":73,"file":"days/2026-12-15.json","bbox":[-108.9379,38.1622,-105.1764,41.0]},
-{"date":"2026-12-16","status":"wind","maxMph":88,"reports":15,"maxReportMph":70,"file":"days/2026-12-16.json","bbox":[-108.11,36.99,-102.04,40.81],"cities":{"fort-collins":66,"colorado-springs":61}}
+{"date":"2026-12-16","status":"wind","maxMph":88,"reports":15,"maxReportMph":70,"file":"days/2026-12-16.json","bbox":[-108.11,36.99,-102.04,40.81],"cities":{"fort-collins":66,"colorado-springs":61}},
+{"date":"2026-12-17","status":"wind","maxMph":69,"file":"days/2026-12-17.json","bbox":[-106.32,36.99,-102.4114,40.81]}
 ]}
