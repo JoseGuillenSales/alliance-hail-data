@@ -760,5 +760,7 @@
 {"date":"2026-12-16","status":"wind","maxMph":88,"reports":15,"maxReportMph":70,"file":"days/2026-12-16.json","bbox":[-108.11,36.99,-102.04,40.81],"cities":{"fort-collins":66,"colorado-springs":61}},
 {"date":"2026-12-17","status":"wind","maxMph":69,"file":"days/2026-12-17.json","bbox":[-106.32,36.99,-102.4114,40.81]},
 {"date":"2026-12-18","status":"wind","maxMph":79,"file":"days/2026-12-18.json","bbox":[-106.653,38.867,-105.1464,41.0]},
-{"date":"2026-12-19","status":"wind","maxMph":91,"file":"days/2026-12-19.json","bbox":[-106.6449,39.055,-105.1811,41.0]}
+{"date":"2026-12-19","status":"wind","maxMph":91,"file":"days/2026-12-19.json","bbox":[-106.6449,39.055,-105.1811,41.0]},
+{"date":"2026-12-20","status":"wind","maxMph":67,"file":"days/2026-12-20.json","bbox":[-105.67,39.5313,-105.3422,40.8083]},
+{"date":"2026-12-21","status":"wind","maxMph":102,"reports":62,"maxReportMph":89,"file":"days/2026-12-21.json","bbox":[-108.82,36.99,-102.727,41.0],"cities":{"boulder":67,"greeley":61}}
 ]}
