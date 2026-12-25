@@ -764,5 +764,6 @@
 {"date":"2026-12-20","status":"wind","maxMph":67,"file":"days/2026-12-20.json","bbox":[-105.67,39.5313,-105.3422,40.8083]},
 {"date":"2026-12-21","status":"wind","maxMph":102,"reports":62,"maxReportMph":89,"file":"days/2026-12-21.json","bbox":[-108.82,36.99,-102.727,41.0],"cities":{"boulder":67,"greeley":61}},
 {"date":"2026-12-22","status":"wind","maxMph":66,"file":"days/2026-12-22.json","bbox":[-105.6738,37.265,-102.1919,38.3048]},
-{"date":"2026-12-23","status":"wind","maxMph":72,"file":"days/2026-12-23.json","bbox":[-106.8586,37.8738,-102.49,40.3]}
+{"date":"2026-12-23","status":"wind","maxMph":72,"file":"days/2026-12-23.json","bbox":[-106.8586,37.8738,-102.49,40.3]},
+{"date":"2026-12-24","status":"wind","maxMph":94,"reports":30,"maxReportMph":86,"file":"days/2026-12-24.json","bbox":[-107.4928,36.99,-104.91,41.0]}
 ]}
